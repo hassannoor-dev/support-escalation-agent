@@ -12,6 +12,9 @@
 [![Gemini](https://img.shields.io/badge/Google_Gemini-API-8E75B2?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Live Demo](https://img.shields.io/badge/Live_API-Swagger_Docs-success?style=for-the-badge&logo=render&logoColor=white)](https://support-escalation-agent.onrender.com/docs#/)
+
+**[🚀 Live API Docs (Swagger UI)](https://support-escalation-agent.onrender.com/docs#/) · [🩺 Health Check](https://support-escalation-agent.onrender.com/health)**
 
 </div>
 
